@@ -1,0 +1,191 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gemini/Google//Crypto Trading Calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Crypto Trading Calendar (UTC+3)
+X-WR-TIMEZONE:Africa/Nairobi
+BEGIN:VTIMEZONE
+TZID:Africa/Nairobi
+X-LIC-LOCATION:Africa/Nairobi
+BEGIN:STANDARD
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:EAT
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+
+; --- 1. ICT KILLZONES (Categories 1-5) ---
+
+BEGIN:VEVENT
+UID:ict_killzone_1_asian@google.com
+SUMMARY:ICT Killzone: Asian
+DESCRIPTION:SESSION KICK-OFF\n\nSession Profile (Geometry of Market):\nDaily Range Formation. Accumulation/Consolidation. Establishes initial daily high and low. \n\nWORKFLOW PHASES:\n\nPHASE 1: RESET & PREPARATION\n■ Log Open: Open post-trade log.\n■ Protocol 0: System Reset\n  - Mental Reset: 2-3 min box breathing (https://www.healthline.com/health/box-breathing)\n  - Re-read Rules: Confirm max daily loss & two-loss stop rule. (Journal: https://www.notion.so, https://sheets.google.com)\n  - Infra Check: Low latency <50ms (https://www.fast.com), Sync time (https://www.google.com/search?q=https://www.time.is/UTC), Check exchange status (Binance, Bybit), Log in to platforms (https://www.tradingview.com, https://www.coinalyze.net)\n  - Risk Arming: Input Account Value & Risk-Per-Trade % into calculator (https://sheets.google.com).\n■ Protocol 1: Regime Gating\n  - HTF Analysis: BTC/ETH 1D/4H/1H charts. Mark BOS/iBOS, OB, FVG. Anchor VWAP. (https://www.tradingview.com)\n  - Capital Flow: Analyze TOTAL3 & BTC.D charts (https://www.tradingview.com/chart/?symbol=CRYPTOCAP:TOTAL3, https://www.tradingview.com/chart/?symbol=CRYPTOCAP:BTC.D)\n  - Leverage & Sentiment: Check OI, Funding Rates (https://www.coinglass.com), Fear & Greed Index (https://alternative.me/crypto/fear-and-greed-index/)\n  - Catalyst Review: Check high-impact news (https://www.forexfactory.com/calendar, https://finance.yahoo.com/, https://coinmarketcal.com, https://token.unlocks.app/, https://cryptopanic.com)\n  - Heatmap Check: (https://coin360.com, https://cryptobubbles.net/)\n  - Synthesis: Label Market Regime (Trending, Ranging, Volatile, Low-Vol) & Activate/Kill strategies.\n\nPHASE 2: ANALYSIS & SELECTION\n■ Protocol 2: Session, Sector & Context\n  - Identify Top 2-3 Hot Sectors by 24h/7d performance & TVL (https://www.coingecko.com/en/categories, https://defillama.com/sectors, https://coinmarketcap.com, https://lunarcrush.com/)\n■ Protocol 3: Risk & Sizing\n  - Set Regime-Adaptive Risk: Adjust sizing & max daily drawdown based on Protocol 1's regime.\n  - Pre-Calculate Position Size using calculator (https://sheets.google.com).\n■ Protocol 4: Coin Curation\n  - Broad Scan: Use screeners (https://www.tradingview.com/crypto-screener/, https://www.google.com/search?q=https://www.coinalyze.net/screener/, https://www.coincodex.com, https://dexscreener.com/new-pairs, https://www.bybit.com/derivatives/en/derivatives-portal, https://www.binance.com/en/square)\n  - Apply Base Filters: 24h Vol ≥ $20m, Liquidity Depth ≥ $500k, No >5% unlocks in 48h (https://token.unlocks.app/), Clean HTF structure.\n  - Deep Dive & Rank: Score shortlist. Check Liquidation Maps (https://www.coinglass.com/LiquidationMap, https://hyblockcapital.com/), Order Book (https://tensorcharts.com/), Event Risk (https://coinmarketcal.com/en/).\n  - Finalize Watchlist: Top 3-5 coins. Set price alerts in TradingView.\n\nPHASE 3: EXECUTION & MONITORING\n■ Protocol 5: Execution Playbook\n  - Wait for alert on final watchlist.\n  - Run 30s Pre-Execution Check: BTC Check, Funding Check, OBI/CVD Check (https://www.coinglass.com, https://tensorcharts.com/).\n  - Execute trade based on activated model. Set SL (structural invalidation) & TP (HTF liquidity pools).\n  - In-Trade Management: Monitor, trail SL if needed. Obey 2-loss rule & max daily drawdown.\n\nPHASE 4: POST-TRADE\n■ Protocol 6: Post-Session Log\n  - Log trade in journal (https://www.notion.so, https://sheets.google.com) with Entry/Exit, P&L, R-multiple, Rationale, Screenshots. Tag Regime, Session, Strategy.
+DTSTART;TZID=Africa/Nairobi:20251030T040000
+DTEND;TZID=Africa/Nairobi:20251030T060000
+RRULE:FREQ=DAILY
+CATEGORIES:ICT KILLZONE
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ict_killzone_2_london@google.com
+SUMMARY:ICT Killzone: London
+DESCRIPTION:SESSION KICK-OFF\n\nSession Profile (Geometry of Market):\nTrend Ignition or Reversal. High probability of sweeping Asian High/Low. Breakouts are common. \n\nWORKFLOW PHASES:\n\nPHASE 1: RESET & PREPARATION\n■ Log Open: Open post-trade log.\n■ Protocol 0: System Reset\n  - Mental Reset: 2-3 min box breathing (https://www.healthline.com/health/box-breathing)\n  - Re-read Rules: Confirm max daily loss & two-loss stop rule. (Journal: https://www.notion.so, https://sheets.google.com)\n  - Infra Check: Low latency <50ms (https://www.fast.com), Sync time (https://www.google.com/search?q=https://www.time.is/UTC), Check exchange status (Binance, Bybit), Log in to platforms (https://www.tradingview.com, https://www.coinalyze.net)\n  - Risk Arming: Input Account Value & Risk-Per-Trade % into calculator (https://sheets.google.com).\n■ Protocol 1: Regime Gating\n  - HTF Analysis: BTC/ETH 1D/4H/1H charts. Mark BOS/iBOS, OB, FVG. Anchor VWAP. (https://www.tradingview.com)\n  - Capital Flow: Analyze TOTAL3 & BTC.D charts (https://www.tradingview.com/chart/?symbol=CRYPTOCAP:TOTAL3, https://www.tradingview.com/chart/?symbol=CRYPTOCAP:BTC.D)\n  - Leverage & Sentiment: Check OI, Funding Rates (https://www.coinglass.com), Fear & Greed Index (https://alternative.me/crypto/fear-and-greed-index/)\n  - Catalyst Review: Check high-impact news (https://www.forexfactory.com/calendar, https://finance.yahoo.com/, https://coinmarketcal.com, https://token.unlocks.app/, https://cryptopanic.com)\n  - Heatmap Check: (https://coin360.com, https://cryptobubbles.net/)\n  - Synthesis: Label Market Regime (Trending, Ranging, Volatile, Low-Vol) & Activate/Kill strategies.\n\nPHASE 2: ANALYSIS & SELECTION\n■ Protocol 2: Session, Sector & Context\n  - Identify Top 2-3 Hot Sectors by 24h/7d performance & TVL (https://www.coingecko.com/en/categories, https://defillama.com/sectors, https://coinmarketcap.com, https://lunarcrush.com/)\n■ Protocol 3: Risk & Sizing\n  - Set Regime-Adaptive Risk: Adjust sizing & max daily drawdown based on Protocol 1's regime.\n  - Pre-Calculate Position Size using calculator (https://sheets.google.com).\n■ Protocol 4: Coin Curation\n  - Broad Scan: Use screeners (https://www.tradingview.com/crypto-screener/, https://www.google.com/search?q=https://www.coinalyze.net/screener/, https://www.coincodex.com, https://dexscreener.com/new-pairs, https://www.bybit.com/derivatives/en/derivatives-portal, https://www.binance.com/en/square)\n  - Apply Base Filters: 24h Vol ≥ $20m, Liquidity Depth ≥ $500k, No >5% unlocks in 48h (https://token.unlocks.app/), Clean HTF structure.\n  - Deep Dive & Rank: Score shortlist. Check Liquidation Maps (https://www.coinglass.com/LiquidationMap, https://hyblockcapital.com/), Order Book (https://tensorcharts.com/), Event Risk (https://coinmarketcal.com/en/).\n  - Finalize Watchlist: Top 3-5 coins. Set price alerts in TradingView.\n\nPHASE 3: EXECUTION & MONITORING\n■ Protocol 5: Execution Playbook\n  - Wait for alert on final watchlist.\n  - Run 30s Pre-Execution Check: BTC Check, Funding Check, OBI/CVD Check (https://www.coinglass.com, https://tensorcharts.com/).\n  - Execute trade based on activated model. Set SL (structural invalidation) & TP (HTF liquidity pools).\n  - In-Trade Management: Monitor, trail SL if needed. Obey 2-loss rule & max daily drawdown.\n\nPHASE 4: POST-TRADE\n■ Protocol 6: Post-Session Log\n  - Log trade in journal (https://www.notion.so, https://sheets.google.com) with Entry/Exit, P&L, R-multiple, Rationale, Screenshots. Tag Regime, Session, Strategy.
+DTSTART;TZID=Africa/Nairobi:20251030T100000
+DTEND;TZID=Africa/Nairobi:20251030T130000
+RRULE:FREQ=DAILY
+CATEGORIES:ICT KILLZONE
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ict_killzone_3_nyam@google.com
+SUMMARY:ICT Killzone: New York AM
+DESCRIPTION:SESSION KICK-OFF\n\nSession Profile (Geometry of Market):\nPeak Volatility. High-volume breakouts, trend acceleration. \n\nPRIME MACRO EVENT WINDOW (AM)\n■ Daily AM News Check: This window (15:00-18:00 UTC+3) aligns with prime US macro data release times (15:30-17:00 UTC+3). Be on high alert for volatility from CPI, PPI, etc.\n■ Review: https://www.forexfactory.com/calendar & https://cryptopanic.com/ for breaking news.\n\nWORKFLOW PHASES:\n\nPHASE 1: RESET & PREPARATION\n■ Log Open: Open post-trade log.\n■ Protocol 0: System Reset\n  - Mental Reset: 2-3 min box breathing (https://www.healthline.com/health/box-breathing)\n  - Re-read Rules: Confirm max daily loss & two-loss stop rule. (Journal: https://www.notion.so, https://sheets.google.com)\n  - Infra Check: Low latency <50ms (https://www.fast.com), Sync time (https://www.google.com/search?q=https://www.time.is/UTC), Check exchange status (Binance, Bybit), Log in to platforms (https://www.tradingview.com, https://www.coinalyze.net)\n  - Risk Arming: Input Account Value & Risk-Per-Trade % into calculator (https://sheets.google.com).\n■ Protocol 1: Regime Gating\n  - HTF Analysis: BTC/ETH 1D/4H/1H charts. Mark BOS/iBOS, OB, FVG. Anchor VWAP. (https://www.tradingview.com)\n  - Capital Flow: Analyze TOTAL3 & BTC.D charts (https://www.tradingview.com/chart/?symbol=CRYPTOCAP:TOTAL3, https://www.tradingview.com/chart/?symbol=CRYPTOCAP:BTC.D)\n  - Leverage & Sentiment: Check OI, Funding Rates (https://www.coinglass.com), Fear & Greed Index (https://alternative.me/crypto/fear-and-greed-index/)\n  - Catalyst Review: Check high-impact news (https://www.forexfactory.com/calendar, https://finance.yahoo.com/, https://coinmarketcal.com, https://token.unlocks.app/, https://cryptopanic.com)\n  - Heatmap Check: (https://coin360.com, https://cryptobubbles.net/)\n  - Synthesis: Label Market Regime (Trending, Ranging, Volatile, Low-Vol) & Activate/Kill strategies.\n\nPHASE 2: ANALYSIS & SELECTION\n■ Protocol 2: Session, Sector & Context\n  - Identify Top 2-3 Hot Sectors by 24h/7d performance & TVL (https://www.coingecko.com/en/categories, https://defillama.com/sectors, https://coinmarketcap.com, https://lunarcrush.com/)\n■ Protocol 3: Risk & Sizing\n  - Set Regime-Adaptive Risk: Adjust sizing & max daily drawdown based on Protocol 1's regime.\n  - Pre-Calculate Position Size using calculator (https://sheets.google.com).\n■ Protocol 4: Coin Curation\n  - Broad Scan: Use screeners (https://www.tradingview.com/crypto-screener/, https://www.google.com/search?q=https://www.coinalyze.net/screener/, https://www.coincodex.com, https://dexscreener.com/new-pairs, https://www.bybit.com/derivatives/en/derivatives-portal, https://www.binance.com/en/square)\n  - Apply Base Filters: 24h Vol ≥ $20m, Liquidity Depth ≥ $500k, No >5% unlocks in 48h (https://token.unlocks.app/), Clean HTF structure.\n  - Deep Dive & Rank: Score shortlist. Check Liquidation Maps (https://www.coinglass.com/LiquidationMap, https://hyblockcapital.com/), Order Book (https://tensorcharts.com/), Event Risk (https://coinmarketcal.com/en/).\n  - Finalize Watchlist: Top 3-5 coins. Set price alerts in TradingView.\n\nPHASE 3: EXECUTION & MONITORING\n■ Protocol 5: Execution Playbook\n  - Wait for alert on final watchlist.\n  - Run 30s Pre-Execution Check: BTC Check, Funding Check, OBI/CVD Check (https://www.coinglass.com, https://tensorcharts.com/).\n  - Execute trade based on activated model. Set SL (structural invalidation) & TP (HTF liquidity pools).\n  - In-Trade Management: Monitor, trail SL if needed. Obey 2-loss rule & max daily drawdown.\n\nPHASE 4: POST-TRADE\n■ Protocol 6: Post-Session Log\n  - Log trade in journal (https://www.notion.so, https://sheets.google.com) with Entry/Exit, P&L, R-multiple, Rationale, Screenshots. Tag Regime, Session, Strategy.
+DTSTART;TZID=Africa/Nairobi:20251030T150000
+DTEND;TZID=Africa/Nairobi:20251030T180000
+RRULE:FREQ=DAILY
+CATEGORIES:ICT KILLZONE
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ict_killzone_4_londonclose@google.com
+SUMMARY:ICT Killzone: London Close
+DESCRIPTION:SESSION KICK-OFF\n\nSession Profile (Geometry of Market):\nLondon traders closing positions can cause trend exhaustion or reversals. Good for fading session high/low. \n\nWORKFLOW PHASES:\n\nPHASE 1: RESET & PREPARATION\n■ Log Open: Open post-trade log.\n■ Protocol 0: System Reset\n  - Mental Reset: 2-3 min box breathing (https://www.healthline.com/health/box-breathing)\n  - Re-read Rules: Confirm max daily loss & two-loss stop rule. (Journal: https://www.notion.so, https://sheets.google.com)\n  - Infra Check: Low latency <50ms (https://www.fast.com), Sync time (https://www.google.com/search?q=https://www.time.is/UTC), Check exchange status (Binance, Bybit), Log in to platforms (https://www.tradingview.com, https://www.coinalyze.net)\n  - Risk Arming: Input Account Value & Risk-Per-Trade % into calculator (https://sheets.google.com).\n■ Protocol 1: Regime Gating\n  - HTF Analysis: BTC/ETH 1D/4H/1H charts. Mark BOS/iBOS, OB, FVG. Anchor VWAP. (https://www.tradingview.com)\n  - Capital Flow: Analyze TOTAL3 & BTC.D charts (https://www.tradingview.com/chart/?symbol=CRYPTOCAP:TOTAL3, https://www.tradingview.com/chart/?symbol=CRYPTOCAP:BTC.D)\n  - Leverage & Sentiment: Check OI, Funding Rates (https://www.coinglass.com), Fear & Greed Index (https://alternative.me/crypto/fear-and-greed-index/)\n  - Catalyst Review: Check high-impact news (https://www.forexfactory.com/calendar, https://finance.yahoo.com/, https://coinmarketcal.com, https://token.unlocks.app/, https://cryptopanic.com)\n  - Heatmap Check: (https://coin360.com, https://cryptobubbles.net/)\n  - Synthesis: Label Market Regime (Trending, Ranging, Volatile, Low-Vol) & Activate/Kill strategies.\n\nPHASE 2: ANALYSIS & SELECTION\n■ Protocol 2: Session, Sector & Context\n  - Identify Top 2-3 Hot Sectors by 24h/7d performance & TVL (https://www.coingecko.com/en/categories, https://defillama.com/sectors, https://coinmarketcap.com, https://lunarcrush.com/)\n■ Protocol 3: Risk & Sizing\n  - Set Regime-Adaptive Risk: Adjust sizing & max daily drawdown based on Protocol 1's regime.\n  - Pre-Calculate Position Size using calculator (https://sheets.google.com).\n■ Protocol 4: Coin Curation\n  - Broad Scan: Use screeners (https://www.tradingview.com/crypto-screener/, https://www.google.com/search?q=https://www.coinalyze.net/screener/, https://www.coincodex.com, https://dexscreener.com/new-pairs, https://www.bybit.com/derivatives/en/derivatives-portal, https://www.binance.com/en/square)\n  - Apply Base Filters: 24h Vol ≥ $20m, Liquidity Depth ≥ $500k, No >5% unlocks in 48h (https://token.unlocks.app/), Clean HTF structure.\n  - Deep Dive & Rank: Score shortlist. Check Liquidation Maps (https://www.coinglass.com/LiquidationMap, https://hyblockcapital.com/), Order Book (https://tensorcharts.com/), Event Risk (https://coinmarketcal.com/en/).\n  - Finalize Watchlist: Top 3-5 coins. Set price alerts in TradingView.\n\nPHASE 3: EXECUTION & MONITORING\n■ Protocol 5: Execution Playbook\n  - Wait for alert on final watchlist.\n  - Run 30s Pre-Execution Check: BTC Check, Funding Check, OBI/CVD Check (https://www.coinglass.com, https://tensorcharts.com/).\n  - Execute trade based on activated model. Set SL (structural invalidation) & TP (HTF liquidity pools).\n  - In-Trade Management: Monitor, trail SL if needed. Obey 2-loss rule & max daily drawdown.\n\nPHASE 4: POST-TRADE\n■ Protocol 6: Post-Session Log\n  - Log trade in journal (https://www.notion.so, https://sheets.google.com) with Entry/Exit, P&L, R-multiple, Rationale, Screenshots. Tag Regime, Session, Strategy.
+DTSTART;TZID=Africa/Nairobi:20251030T180000
+DTEND;TZID=Africa/Nairobi:20251030T200000
+RRULE:FREQ=DAILY
+CATEGORIES:ICT KILLZONE
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ict_killzone_5_nypm@google.com
+SUMMARY:ICT Killzone: New York PM
+DESCRIPTION:SESSION KICK-OFF\n\nSession Profile (Geometry of Market):\nContinuation of NY move, but pullback/reversal risk increases. Profit-taking often accelerates. \n\nPRIME MACRO EVENT WINDOW (PM)\n■ Daily PM News Check: This window (21:00-23:00 UTC+3) aligns with late US announcements (e.g., FOMC statements ~21:00 UTC+3). Expect high volatility.\n■ Review: https://www.forexfactory.com/calendar & https://cryptopanic.com/ for breaking news.\n\nWORKFLOW PHASES:\n\nPHASE 1: RESET & PREPARATION\n■ Log Open: Open post-trade log.\n■ Protocol 0: System Reset\n  - Mental Reset: 2-3 min box breathing (https://www.healthline.com/health/box-breathing)\n  - Re-read Rules: Confirm max daily loss & two-loss stop rule. (Journal: https://www.notion.so, https://sheets.google.com)\n  - Infra Check: Low latency <50ms (https://www.fast.com), Sync time (https://www.google.com/search?q=https://www.time.is/UTC), Check exchange status (Binance, Bybit), Log in to platforms (https://www.tradingview.com, https://www.coinalyze.net)\n  - Risk Arming: Input Account Value & Risk-Per-Trade % into calculator (https://sheets.google.com).\n■ Protocol 1: Regime Gating\n  - HTF Analysis: BTC/ETH 1D/4H/1H charts. Mark BOS/iBOS, OB, FVG. Anchor VWAP. (https://www.tradingview.com)\n  - Capital Flow: Analyze TOTAL3 & BTC.D charts (https://www.tradingview.com/chart/?symbol=CRYPTOCAP:TOTAL3, https://www.tradingview.com/chart/?symbol=CRYPTOCAP:BTC.D)\n  - Leverage & Sentiment: Check OI, Funding Rates (https://www.coinglass.com), Fear & Greed Index (https://alternative.me/crypto/fear-and-greed-index/)\n  - Catalyst Review: Check high-impact news (https://www.forexfactory.com/calendar, https://finance.yahoo.com/, https://coinmarketcal.com, https://token.unlocks.app/, https://cryptopanic.com)\n  - Heatmap Check: (https://coin360.com, https://cryptobubbles.net/)\n  - Synthesis: Label Market Regime (Trending, Ranging, Volatile, Low-Vol) & Activate/Kill strategies.\n\nPHASE 2: ANALYSIS & SELECTION\n■ Protocol 2: Session, Sector & Context\n  - Identify Top 2-3 Hot Sectors by 24h/7d performance & TVL (https://www.coingecko.com/en/categories, https://defillama.com/sectors, https://coinmarketcap.com, https://lunarcrush.com/)\n■ Protocol 3: Risk & Sizing\n  - Set Regime-Adaptive Risk: Adjust sizing & max daily drawdown based on Protocol 1's regime.\n  - Pre-Calculate Position Size using calculator (https://sheets.google.com).\n■ Protocol 4: Coin Curation\n  - Broad Scan: Use screeners (https://www.tradingview.com/crypto-screener/, https://www.google.com/search?q=https://www.coinalyze.net/screener/, https://www.coincodex.com, https://dexscreener.com/new-pairs, https://www.bybit.com/derivatives/en/derivatives-portal, https://www.binance.com/en/square)\n  - Apply Base Filters: 24h Vol ≥ $20m, Liquidity Depth ≥ $500k, No >5% unlocks in 48h (https://token.unlocks.app/), Clean HTF structure.\n  - Deep Dive & Rank: Score shortlist. Check Liquidation Maps (https://www.coinglass.com/LiquidationMap, https://hyblockcapital.com/), Order Book (https://tensorcharts.com/), Event Risk (https://coinmarketcal.com/en/).\n  - Finalize Watchlist: Top 3-5 coins. Set price alerts in TradingView.\n\nPHASE 3: EXECUTION & MONITORING\n■ Protocol 5: Execution Playbook\n  - Wait for alert on final watchlist.\n  - Run 30s Pre-Execution Check: BTC Check, Funding Check, OBI/CVD Check (https://www.coinglass.com, https://tensorcharts.com/).\n  - Execute trade based on activated model. Set SL (structural invalidation) & TP (HTF liquidity pools).\n  - In-Trade Management: Monitor, trail SL if needed. Obey 2-loss rule & max daily drawdown.\n\nPHASE 4: POST-TRADE (EOD WRAP-UP)\n■ Protocol 6: Post-Session Log\n  - Log ALL trades for the day in journal (https://www.notion.so, https://sheets.google.com). Tag Regime, Session, Strategy.\n■ EOD Wrap & Setup for Tomorrow:\n  - Note mistakes & observations.\n  - Review daily performance.\n  - Set preliminary bias for next Asian session.\n  - Shut down platforms.
+DTSTART;TZID=Africa/Nairobi:20251030T210000
+DTEND;TZID=Africa/Nairobi:20251030T230000
+RRULE:FREQ=DAILY
+CATEGORIES:ICT KILLZONE
+END:VEVENT
+
+; --- 2. MAJOR SESSIONS & OVERLAPS ---
+
+BEGIN:VEVENT
+UID:major_session_asia@google.com
+SUMMARY:Major Session: Asia (Tokyo)
+DESCRIPTION:Major financial market session. Often sets the initial daily range and liquidity targets (highs/lows) for the London session to sweep.
+DTSTART;TZID=Africa/Nairobi:20251030T030000
+DTEND;TZID=Africa/Nairobi:20251030T120000
+RRULE:FREQ=DAILY
+CATEGORIES:MAJOR SESSION
+TRANSP:TRANSPARENT
+END:VEVENT
+
+BEGIN:VEVENT
+UID:major_session_london@google.com
+SUMMARY:Major Session: London (Europe)
+DESCRIPTION:Major financial market session. Highest volume, often defines the "true" daily trend.
+DTSTART;TZID=Africa/Nairobi:20251030T100000
+DTEND;TZID=Africa/Nairobi:20251030T190000
+RRULE:FREQ=DAILY
+CATEGORIES:MAJOR SESSION
+TRANSP:TRANSPARENT
+END:VEVENT
+
+BEGIN:VEVENT
+UID:major_session_ny@google.com
+SUMMARY:Major Session: New York (N. America)
+DESCRIPTION:Major financial market session. High liquidity and volatility, driven by US data and equity markets.
+DTSTART;TZID=Africa/Nairobi:20251030T160000
+DTEND;TZID=Africa/Nairobi:20251031T010000
+RRULE:FREQ=DAILY
+CATEGORIES:MAJOR SESSION
+TRANSP:TRANSPARENT
+END:VEVENT
+
+BEGIN:VEVENT
+UID:overlap_sydney_tokyo@google.com
+SUMMARY:Session Overlap: Sydney / Tokyo
+DESCRIPTION:Overlap of Australian and Asian markets. Modest increase in liquidity for AUD, NZD, and JPY-related assets.
+DTSTART;TZID=Africa/Nairobi:20251030T030000
+DTEND;TZID=Africa/Nairobi:20251030T100000
+RRULE:FREQ=DAILY
+CATEGORIES:SESSION OVERLAP
+TRANSP:TRANSPARENT
+END:VEVENT
+
+BEGIN:VEVENT
+UID:overlap_london_tokyo@google.com
+SUMMARY:Session Overlap: London / Tokyo
+DESCRIPTION:Transition period signaling the end of the Asian session and the start of European trading.
+DTSTART;TZID=Africa/Nairobi:20251030T110000
+DTEND;TZID=Africa/Nairobi:20251030T120000
+RRULE:FREQ=DAILY
+CATEGORIES:SESSION OVERLAP
+TRANSP:TRANSPARENT
+END:VEVENT
+
+BEGIN:VEVENT
+UID:overlap_london_ny@google.com
+SUMMARY:Session Overlap: London / New York (PEAK VOLATILITY)
+DESCRIPTION:The most liquid and volatile period of the trading day. High trading volume and tight spreads. Prime time for breakouts and major moves.
+DTSTART;TZID=Africa/Nairobi:20251030T160000
+DTEND;TZID=Africa/Nairobi:20251030T200000
+RRULE:FREQ=DAILY
+CATEGORIES:SESSION OVERLAP
+TRANSP:TRANSPARENT
+END:VEVENT
+
+; --- 3. WEEKLY & MONTHLY REVIEWS ---
+
+BEGIN:VEVENT
+UID:weekly_review_sunday@google.com
+SUMMARY:Weekly Review & Next Week Prep
+DESCRIPTION:Protocol 6 (Weekly): Conduct weekly review, analyze trends, and refine process.\n\nTASKS:\n■ Last Week Evaluation: Log all trade data from the week. Filter journal by Regime, Model, Sector. Review win rate, R-multiple distribution.\n■ Answer Key Questions: Which Regime/Model was most profitable? What was my biggest repeatable mistake?\n■ Prepare Next Week Activities:\n  - Revise Economic Calendar: Check https://www.forexfactory.com/calendar for high-impact news for the upcoming week.\n  - Review Crypto Catalysts: Check https://coinmarketcal.com/en/ and https://token.unlocks.app/ for major events.\n  - Sector Rotation Deep Dive: Use https://defillama.com/sectors to analyze 7-day TVL changes.\n  - On-Chain Health Check: Review https://santiment.net/ dashboards for BTC, ETH, and top watchlist items.\n  - Define ONE specific, actionable rule or adjustment for the upcoming week based on this data.
+DTSTART;TZID=Africa/Nairobi:20251102T100000
+DTEND;TZID=Africa/Nairobi:20251102T120000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+CATEGORIES:PLANNING & REVIEW
+END:VEVENT
+
+BEGIN:VEVENT
+UID:monthly_review_first_sunday@google.com
+SUMMARY:Monthly Review & Planning
+DESCRIPTION:Protocol 6 (Monthly): Perform monthly review as part of the weekly plan on the first Sunday of the month.\n\nTASKS:\n■ Review Weekly Action Items: Are they leading to improved performance metrics?\n■ Check for Edge Decay: Is my edge in any specific model/regime decaying?\n■ Adjust System: Do I need to adjust thresholds (RVOL, funding) or my sector scanning process?\n■ Long-Term Planning: Review monthly charts and set macro bias for the month ahead.
+DTSTART;TZID=Africa/Nairobi:20251102T120000
+DTEND;TZID=Africa/Nairobi:20251102T130000
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+CATEGORIES:PLANNING & REVIEW
+END:VEVENT
+
+; --- 4. CATEGORY 6 (TRIAGE) TEMPLATE ---
+
+BEGIN:VEVENT
+UID:triage_event_template_1@google.com
+SUMMARY:Category 6: Triage Event 
+
+$$TEMPLATE - DUPLICATE ME$$
+
+
+DESCRIPTION:Use this event to log and track developing events, unscheduled news, or new catalysts.\n\n■ Context: 
+
+$$e.g., Previously unseen/unscheduled, Sudden announcement, Developing story with unknown deadline$$
+
+\n\n■ Event Details: 
+
+$$e.g., US Government shutdown deadline, New SEC filing, Exchange hack, Sudden narrative hype on Twitter$$
+
+\n\n■ Potential Market Impact: 
+
+$$e.g., Risk-off, Sector-specific pump, High volatility expected$$
+
+\n\n■ Action Plan: 
+
+$$e.g., Monitor, Stand aside, Add coin to watchlist, Set alerts at key levels$$
+
+
+DTSTART;TZID=Africa/Nairobi;VALUE=DATE:20251031
+TRANSP:TRANSPARENT
+CATEGORIES:TRIAGE & CATALYST
+END:VEVENT
+
+END:VCALENDAR
